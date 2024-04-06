@@ -13,9 +13,7 @@ geocoder = "^1.38.1"
 aiohttp = "^3.9.3"
 peewee = "^3.17.1"
 pypdf3 = "^1.0.6"
-pyqt5-qt5 = "5.15.2"
 decorator = "^5.1.1"
-pyqt5 = "^5.15.10"
 pymysql = "^1.1.0"
 sentry-sdk = "^1.44.0"
 colorama = "^0.4.6"
@@ -24,6 +22,7 @@ python-docx = "^1.1.0"
 docxtpl = "^0.16.8"
 weasyprint = "^61.2"
 rsa = "^4.9"
+pyqt5-tools = "^5.15.9.3.3"
 
 
 [build-system]
